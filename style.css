@@ -1,0 +1,165 @@
+\* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  background-color: #edf3f8;
+  color: #2c3a47;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.desk-clock {
+  width: 100%;
+  max-width: 490px;
+  background-color: #fdfcfa;
+  border: 1.5px solid #c6d5e3;
+  border-radius: 18px;
+  padding: 20px 22px;
+}
+
+.top-note {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #e3ebf2;
+}
+
+#greetingText {
+  font-size: 14px;
+  font-weight: bold;
+  color: #4a6b82;
+}
+
+.ampm {
+  font-size: 12px;
+  font-weight: bold;
+  color: #4a6b82;
+  background-color: #e6eff6;
+  padding: 3px 10px;
+  border-radius: 10px;
+}
+
+.clock-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+
+.left-side {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.tile {
+  background-color: #f1f6fa;
+  border: 1px solid #cddbe8;
+  border-radius: 12px;
+  padding: 12px 10px;
+  min-width: 66px;
+  text-align: center;
+}
+
+.num {
+  display: block;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 30px;
+  font-weight: bold;
+  color: #2c3a47;
+}
+
+.unit {
+  display: block;
+  font-size: 11px;
+  color: #6b7f91;
+  margin-top: 3px;
+}
+
+.dots {
+  font-size: 24px;
+  font-weight: bold;
+  color: #6b7f91;
+}
+
+.right-side {
+  border-left: 1px solid #dce6ef;
+  padding-left: 16px;
+  text-align: left;
+}
+
+.day-name {
+  font-size: 17px;
+  font-weight: bold;
+  color: #2c3a47;
+}
+
+.full-date {
+  font-size: 13px;
+  color: #607385;
+  margin-top: 2px;
+  margin-bottom: 12px;
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.switch-btn {
+  font-family: inherit;
+  font-size: 12px;
+  padding: 5px 12px;
+  background-color: #ffffff;
+  color: #4a6b82;
+  border: 1px solid #9db4c7;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.switch-btn:hover {
+  background-color: #eef4f9;
+}
+
+.hide {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .clock-body {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .right-side {
+    border-left: none;
+    border-top: 1px solid #dce6ef;
+    padding-left: 0;
+    padding-top: 14px;
+    text-align: center;
+    width: 100%;
+  }
+
+  .btn-group {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .tile {
+    min-width: 60px;
+  }
+
+  .num {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Clock</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="desk-clock">
+    <div class="top-note">
+      <span id="greetingText">Good Morning</span>
+      <span id="ampmText" class="ampm">AM</span>
+    </div>
+
+    <div class="clock-body">
+      <div class="left-side">
+        <div class="tile">
+          <span id="hrs" class="num">00</span>
+          <span class="unit">hrs</span>
+        </div>
+
+        <span class="dots">:</span>
+
+        <div class="tile">
+          <span id="mins" class="num">00</span>
+          <span class="unit">min</span>
+        </div>
+
+        <span id="secDots" class="dots">:</span>
+
+        <div id="secTile" class="tile">
+          <span id="secs" class="num">00</span>
+          <span class="unit">sec</span>
+        </div>
+      </div>
+
+      <div class="right-side">
+        <p id="dayText" class="day-name">Saturday</p>
+        <p id="dateText" class="full-date">28 Nov, 2026</p>
+
+        <div class="btn-group">
+          <button type="button" id="formatBtn" class="switch-btn">24-hour</button>
+          <button type="button" id="secBtn" class="switch-btn">Hide sec</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
